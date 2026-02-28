@@ -9,7 +9,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white.withValues(alpha: .1),
+      backgroundColor: Appcolors.secondaryColor.withValues(alpha: .4),
       body: SingleChildScrollView(
         child: SafeArea(
           child: Padding(
@@ -135,7 +135,7 @@ class HomeScreen extends StatelessWidget {
                       width: 156,
                       height: 164,
                       decoration: BoxDecoration(
-                        color: Appcolors.secondaryColor.withValues(alpha: 0.2),
+                        color: Colors.white,
                         borderRadius: BorderRadius.circular(24),
                       ),
                       child: Column(
@@ -170,7 +170,7 @@ class HomeScreen extends StatelessWidget {
                       width: 156,
                       height: 164,
                       decoration: BoxDecoration(
-                        color: Appcolors.secondaryColor.withValues(alpha: 0.2),
+                        color: Colors.white,
                         borderRadius: BorderRadius.circular(24),
                       ),
                       child: Column(
@@ -226,7 +226,7 @@ class HomeScreen extends StatelessWidget {
                   width: 327,
                   height: 74,
                   decoration: BoxDecoration(
-                    color: Appcolors.secondaryColor.withValues(alpha: 0.2),
+                    color: Colors.white,
                     borderRadius: BorderRadius.circular(20),
                   ),
                   child: ListTile(
@@ -274,7 +274,7 @@ class HomeScreen extends StatelessWidget {
                   width: 327,
                   height: 74,
                   decoration: BoxDecoration(
-                    color: Appcolors.secondaryColor.withValues(alpha: 0.2),
+                    color: Colors.white,
                     borderRadius: BorderRadius.circular(20),
                   ),
                   child: ListTile(

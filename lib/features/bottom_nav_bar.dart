@@ -79,7 +79,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
       controller: controller,
       tabs: tabs,
       navBarBuilder: (navBarConfig) =>
-          Style10BottomNavBar(navBarConfig: navBarConfig ,height: 70,navBarDecoration: NavBarDecoration(
+          Style10BottomNavBar(navBarConfig: navBarConfig ,height: 50,navBarDecoration: NavBarDecoration(
             color: Colors.white
           ),),
     );
