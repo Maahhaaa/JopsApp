@@ -6,5 +6,9 @@ class Images {
   static String savednavIcone = "assets/icons/Saved.png";
   static String searchIcone = "assets/icons/search.png";
   static String profileimage = "assets/images/Ellipse.png";
-  static String filtericon = "assets/icons/filter.png";
+  static String filterIcon = "assets/icons/filter.png";
+  static String burgerImage = "assets/images/burgerKing.png";
+  static String jRimage = "assets/images/JR.png";
+  static String productImage = "assets/images/ProductManager.png";
+  static String srImage = "assets/images/SR.png";
 }
