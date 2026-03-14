@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/core/helper/images.dart';
 import 'package:flutter_application_1/core/helper/strings.dart';
-import 'package:flutter_application_1/core/theme/appColors.dart';
+import 'package:flutter_application_1/core/theme/app_colors.dart';
 import 'package:flutter_application_1/features/onboarding/widgets/buttons_row.dart';
 import 'package:flutter_application_1/features/onboarding/widgets/description.dart';
 import 'package:flutter_application_1/features/onboarding/widgets/title.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});
@@ -15,25 +16,25 @@ class OnboardingScreen extends StatelessWidget {
       backgroundColor: Colors.white,
       appBar: AppBar(
         // leading: Icon(Icons.arrow_back),
-        toolbarHeight: 90,
+        toolbarHeight: 90.h,
         actions: [
           Padding(
-            padding: EdgeInsetsGeometry.only(right: 20),
+            padding: EdgeInsetsGeometry.only(right: 20.w),
             child: Icon(
               Icons.arrow_forward_ios,
-              size: 20,
+              size: 20.r,
               color: Appcolors.primaryColor,
             ),
           ),
         ],
         centerTitle: false,
         title: Padding(
-          padding: EdgeInsetsGeometry.only(left: 20),
+          padding: EdgeInsetsGeometry.only(left: 20.w),
           child: Text(
             Strings.continueAsaguest,
             style: TextStyle(
               color: Appcolors.primaryColor,
-              fontSize: 20,
+              fontSize: 20.sp,
               fontWeight: FontWeight.w500,
             ),
           ),
@@ -41,7 +42,7 @@ class OnboardingScreen extends StatelessWidget {
         backgroundColor: Colors.white,
       ),
       body: Padding(
-        padding: EdgeInsetsGeometry.symmetric(horizontal: 10),
+        padding: EdgeInsetsGeometry.symmetric(horizontal: 10.w),
         child: Column(
           children: [
             Image.asset(Images.onboardingImage),

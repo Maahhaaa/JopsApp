@@ -5,6 +5,6 @@ class NotificationsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Text("notifications"));
+    return Center(child: Text("notifications"));
   }
 }

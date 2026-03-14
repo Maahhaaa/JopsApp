@@ -36,6 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   google_fonts: ^8.0.2
   persistent_bottom_nav_bar_v2: ^6.2.0
+  flutter_screenutil: ^5.9.3
 
 dev_dependencies:
   flutter_test:

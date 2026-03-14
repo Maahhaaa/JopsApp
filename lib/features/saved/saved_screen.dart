@@ -5,6 +5,6 @@ class SavedScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Text("Saved"));
+    return Center(child: Text("Saved"));
   }
 }

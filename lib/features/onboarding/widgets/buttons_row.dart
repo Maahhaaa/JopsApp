@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/core/helper/strings.dart';
-import 'package:flutter_application_1/core/theme/appColors.dart';
+import 'package:flutter_application_1/core/theme/app_colors.dart';
 import 'package:flutter_application_1/features/auth/login/login.dart';
 import 'package:flutter_application_1/features/auth/register/register.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class OnboardingButtonsRow extends StatelessWidget {
   const OnboardingButtonsRow({super.key});
@@ -10,7 +11,7 @@ class OnboardingButtonsRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsetsGeometry.only(top: 30, bottom: 15),
+      padding: EdgeInsetsGeometry.only(top: 30.h, bottom: 15.h),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
         children: [
@@ -24,9 +25,9 @@ class OnboardingButtonsRow extends StatelessWidget {
             style: ElevatedButton.styleFrom(
               elevation: 4,
               backgroundColor: Appcolors.primaryColor,
-              minimumSize: Size(150, 50),
+              minimumSize: Size(150.w, 50.h),
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(10.r),
               ),
             ),
             child: Text(
@@ -34,7 +35,7 @@ class OnboardingButtonsRow extends StatelessWidget {
               style: TextStyle(
                 color: Colors.white,
                 fontWeight: FontWeight.bold,
-                fontSize: 16,
+                fontSize: 16.sp,
               ),
             ),
           ),
@@ -47,14 +48,14 @@ class OnboardingButtonsRow extends StatelessWidget {
             },
             style: TextButton.styleFrom(
               foregroundColor: Colors.black,
-              minimumSize: Size(150, 50),
+              minimumSize: Size(150.w, 50.h),
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(10.r),
               ),
             ),
             child: Text(
               Strings.registerText,
-              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16.sp),
             ),
           ),
         ],
