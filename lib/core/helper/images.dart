@@ -11,4 +11,5 @@ class Images {
   static String jRimage = "assets/images/JR.png";
   static String productImage = "assets/images/ProductManager.png";
   static String srImage = "assets/images/SR.png";
+  static String editIcon = "assets/icons/edit.png";
 }
