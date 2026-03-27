@@ -11,14 +11,14 @@ class OnboardingTitle extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsetsGeometry.only(bottom: 20.h, top: 5.h),
+      padding: EdgeInsetsGeometry.only(bottom: 22.h, top: 18.h),
       child: SizedBox(
-        width: 270.w,
+        width: 343.w,
         child: Text(
           Strings.onboardingTitle,
           style: TextStyle(
             color: Appcolors.primaryColor,
-            fontSize: 35.sp,
+            fontSize: 36.sp,
             fontWeight: FontWeight.w600,
           ),
           textAlign: TextAlign.center,

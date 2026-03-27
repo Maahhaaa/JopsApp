@@ -10,11 +10,11 @@ class OnboardingDescription extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      width: 300.w,
+      width: 323.w,
       child: Text(
         Strings.onboardingDescribtion,
         textAlign: TextAlign.center,
-        style: TextStyle(fontSize: 15.sp),
+        style: TextStyle(fontSize: 14.sp),
       ),
     );
   }

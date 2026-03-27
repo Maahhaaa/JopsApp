@@ -42,10 +42,13 @@ class OnboardingScreen extends StatelessWidget {
         backgroundColor: Colors.white,
       ),
       body: Padding(
-        padding: EdgeInsetsGeometry.symmetric(horizontal: 10.w),
+        padding: EdgeInsetsGeometry.symmetric(horizontal: 16.w),
         child: Column(
           children: [
-            Image.asset(Images.onboardingImage),
+            Padding(
+              padding:EdgeInsets.symmetric(horizontal: 12.w),
+              child: Image.asset(Images.onboardingImage ,width: 300.w,height: 317.h,),
+            ),
             OnboardingTitle(),
             OnboardingDescription(),
             OnboardingButtonsRow(),

@@ -11,7 +11,7 @@ class OnboardingButtonsRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsetsGeometry.only(top: 30.h, bottom: 15.h),
+      padding: EdgeInsetsGeometry.only(top: 60.h, bottom: 15.h),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
         children: [
@@ -25,7 +25,7 @@ class OnboardingButtonsRow extends StatelessWidget {
             style: ElevatedButton.styleFrom(
               elevation: 4,
               backgroundColor: Appcolors.primaryColor,
-              minimumSize: Size(150.w, 50.h),
+              minimumSize: Size(160.w, 60.h),
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(10.r),
               ),
@@ -35,7 +35,7 @@ class OnboardingButtonsRow extends StatelessWidget {
               style: TextStyle(
                 color: Colors.white,
                 fontWeight: FontWeight.bold,
-                fontSize: 16.sp,
+                fontSize: 20.sp,
               ),
             ),
           ),
@@ -48,14 +48,14 @@ class OnboardingButtonsRow extends StatelessWidget {
             },
             style: TextButton.styleFrom(
               foregroundColor: Colors.black,
-              minimumSize: Size(150.w, 50.h),
+              minimumSize: Size(160.w, 60.h),
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(10.r),
               ),
             ),
             child: Text(
               Strings.registerText,
-              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16.sp),
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20.sp),
             ),
           ),
         ],

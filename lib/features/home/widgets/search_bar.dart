@@ -18,7 +18,7 @@ class CustomSearchBar extends StatelessWidget {
         prefixIcon: Padding(
           padding: EdgeInsets.all(11.r),
           child: Image.asset(
-            Images.searchIcone,
+            Images.searchgreyIcone,
             width: 15.w,
             height: 14.h,
           ),
