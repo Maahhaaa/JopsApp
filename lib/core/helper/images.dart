@@ -13,4 +13,8 @@ class Images {
   static String productImage = "assets/images/ProductManager.png";
   static String srImage = "assets/images/SR.png";
   static String editIcon = "assets/icons/edit.png";
+  static String googleIcon = "assets/images/Google.png";
+  static String hpIcon = "assets/images/HP.png";
+  static String spotifyIcon = "assets/images/Spotify.png";
+
 }

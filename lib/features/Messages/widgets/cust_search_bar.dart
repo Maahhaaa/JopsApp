@@ -12,14 +12,15 @@ class CustSearchBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return TextField(
       decoration: InputDecoration(
+        contentPadding: EdgeInsets.symmetric(vertical: 8.h),
         filled: true,
         fillColor: Colors.white,
         prefixIcon: Padding(
-          padding: EdgeInsets.all(11.r),
+          padding: EdgeInsets.only(left: 25.w ,right: 5.w),
           child: Image.asset(
             Images.searchgreyIcone,
             width: 15.w,
-            height: 14.h,
+            height: 14.5.h,
           ),
         ),
         border: OutlineInputBorder(
@@ -43,6 +44,7 @@ class CustSearchBar extends StatelessWidget {
           color: Colors.grey,
         ),
       ),
+  
     );
   }
 }
