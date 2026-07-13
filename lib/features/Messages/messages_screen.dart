@@ -5,8 +5,32 @@ import 'package:flutter_application_1/core/theme/styles.dart';
 import 'package:flutter_application_1/features/Messages/widgets/cust_search_bar.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-class MessagesScreen extends StatelessWidget {
-  const MessagesScreen({super.key});
+class MessagesScreen extends StatefulWidget {
+  MessagesScreen({super.key});
+
+  @override
+  State<MessagesScreen> createState() => _MessagesScreenState();
+}
+
+class _MessagesScreenState extends State<MessagesScreen> {
+  final List<String> title = ["Google", "HP", "Spotify"];
+  final List<String> subtitle = [
+    "Are you available for an intervi......",
+    "We are looking forward to takin.....",
+    "Are you available for an interview ...............",
+  ];
+  final List<String> leading = [
+    Images.googleIcon,
+    Images.hpIcon,
+    Images.spotifyIcon,
+  ];
+  final List<String> trailing = [
+    Images.googleIcon,
+    Images.hpIcon,
+    Images.spotifyIcon,
+  ];
+  final List<String> numberOfMessages = ["4", "3", "1"];
+  final List<bool> isRead = [false, false, true];
 
   @override
   Widget build(BuildContext context) {
@@ -42,28 +66,55 @@ class MessagesScreen extends StatelessWidget {
                 itemBuilder: (context, index) {
                   return ListTile(
                     contentPadding: EdgeInsets.symmetric(vertical: 10.h),
-                    title: Text("Google" ,style: Styles.poppins14medium.copyWith(fontSize: 15.sp),),
-                    subtitle: Text("Are you available for an intervi......" ,style: Styles.poppins16Regular.copyWith(fontSize: 14.sp),),
-                    leading: Image.asset(Images.googleIcon ,width: 40.w,height: 40.h,),
+                    title: Text(
+                      title[0],
+                      style: Styles.poppins14medium.copyWith(fontSize: 15.sp),
+                    ),
+                    subtitle: Text(
+                      subtitle[index],
+                      style: Styles.poppins16Regular.copyWith(
+                        fontSize: 14.sp,
+                        color: isRead[index] == true
+                            ? Colors.grey
+                            : Colors.black,
+                      ),
+                    ),
+                    leading: Image.asset(
+                      leading[index],
+                      width: 40.w,
+                      height: 40.h,
+                    ),
                     trailing: Column(
                       spacing: 3.h,
                       crossAxisAlignment: CrossAxisAlignment.end,
                       children: [
-                        Text("11:45 am" , style: Styles.poppins14semibold,),
-                        Container(
-                          width: 21.w,
-                          height: 16.h,
-                          decoration: BoxDecoration(
-                            color: Appcolors.primaryColor,
-                            borderRadius:BorderRadius.circular(198.r)
+                        Text(
+                          "11:45 am",
+                          style: Styles.poppins14semibold.copyWith(
+                            color: isRead[index] == true
+                                ? Colors.grey
+                                : Colors.black,
                           ),
-                          child: Center(
-                            child: Text("2" ,style: Styles.poppins14medium.copyWith(
-                              color: Colors.white,
-                              fontSize: 10.sp,
-                            ),),
-                          ),
-                        )
+                        ),
+                        isRead[index] == true
+                            ? SizedBox()
+                            : Container(
+                                width: 21.w,
+                                height: 16.h,
+                                decoration: BoxDecoration(
+                                  color: Appcolors.primaryColor,
+                                  borderRadius: BorderRadius.circular(198.r),
+                                ),
+                                child: Center(
+                                  child: Text(
+                                    numberOfMessages[index],
+                                    style: Styles.poppins14medium.copyWith(
+                                      color: Colors.white,
+                                      fontSize: 10.sp,
+                                    ),
+                                  ),
+                                ),
+                              ),
                       ],
                     ),
                   );
